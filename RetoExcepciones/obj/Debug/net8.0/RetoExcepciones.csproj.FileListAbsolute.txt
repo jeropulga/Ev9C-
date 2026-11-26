@@ -1,0 +1,14 @@
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoExcepciones\bin\Debug\net8.0\RetoExcepciones.exe
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoExcepciones\bin\Debug\net8.0\RetoExcepciones.deps.json
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoExcepciones\bin\Debug\net8.0\RetoExcepciones.runtimeconfig.json
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoExcepciones\bin\Debug\net8.0\RetoExcepciones.dll
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoExcepciones\bin\Debug\net8.0\RetoExcepciones.pdb
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoExcepciones\obj\Debug\net8.0\RetoExcepciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoExcepciones\obj\Debug\net8.0\RetoExcepciones.AssemblyInfoInputs.cache
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoExcepciones\obj\Debug\net8.0\RetoExcepciones.AssemblyInfo.cs
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoExcepciones\obj\Debug\net8.0\RetoExcepciones.csproj.CoreCompileInputs.cache
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoExcepciones\obj\Debug\net8.0\RetoExcepciones.dll
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoExcepciones\obj\Debug\net8.0\refint\RetoExcepciones.dll
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoExcepciones\obj\Debug\net8.0\RetoExcepciones.pdb
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoExcepciones\obj\Debug\net8.0\RetoExcepciones.genruntimeconfig.cache
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoExcepciones\obj\Debug\net8.0\ref\RetoExcepciones.dll

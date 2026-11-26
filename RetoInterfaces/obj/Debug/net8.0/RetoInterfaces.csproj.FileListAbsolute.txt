@@ -1,0 +1,14 @@
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoInterfaces\bin\Debug\net8.0\RetoInterfaces.exe
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoInterfaces\bin\Debug\net8.0\RetoInterfaces.deps.json
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoInterfaces\bin\Debug\net8.0\RetoInterfaces.runtimeconfig.json
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoInterfaces\bin\Debug\net8.0\RetoInterfaces.dll
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoInterfaces\bin\Debug\net8.0\RetoInterfaces.pdb
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoInterfaces\obj\Debug\net8.0\RetoInterfaces.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoInterfaces\obj\Debug\net8.0\RetoInterfaces.AssemblyInfoInputs.cache
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoInterfaces\obj\Debug\net8.0\RetoInterfaces.AssemblyInfo.cs
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoInterfaces\obj\Debug\net8.0\RetoInterfaces.csproj.CoreCompileInputs.cache
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoInterfaces\obj\Debug\net8.0\RetoInterfaces.dll
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoInterfaces\obj\Debug\net8.0\refint\RetoInterfaces.dll
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoInterfaces\obj\Debug\net8.0\RetoInterfaces.pdb
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoInterfaces\obj\Debug\net8.0\RetoInterfaces.genruntimeconfig.cache
+C:\Users\pulga\Documents\Codex\2026-11-25\a\outputs\EV9_CSharp\RetoInterfaces\obj\Debug\net8.0\ref\RetoInterfaces.dll

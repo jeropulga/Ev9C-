@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "flfEwxhX0wA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\pulga\\Documents\\Codex\\2026-11-25\\a\\outputs\\EV9_CSharp\\RetoInterfaces\\RetoInterfaces.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\pulga\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.31\\microsoft.netcore.app.ref.8.0.31.nupkg.sha512",
+    "C:\\Users\\pulga\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.31\\microsoft.windowsdesktop.app.ref.8.0.31.nupkg.sha512",
+    "C:\\Users\\pulga\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.31\\microsoft.aspnetcore.app.ref.8.0.31.nupkg.sha512",
+    "C:\\Users\\pulga\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.31\\microsoft.netcore.app.host.win-x64.8.0.31.nupkg.sha512"
+  ],
+  "logs": []
+}
